@@ -6,6 +6,8 @@ import Cronologia from './components/Cronologia'
 import Footer from './components/Footer'
 import './App.css'
 
+//DA GUARDARE MOBILE A 480
+
 function App() {
   return(
  <BrowserRouter>
